@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Slavyan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<video class="video-background" autoplay muted loop playsinline id="bgVideo">
+    <source src="video.mp4" type="video/mp4">
+</video>
+
+<div class="overlay"></div>
+
+<div class="glass-card">
+    
+    <div class="avatar">
+        <img src="avatar.jpg" alt="Slavyan">
+    </div>
+    
+    <div class="name-section">
+        <h1 class="name">Slavyan</h1>
+        <p class="nickname">@SXSLAVYAN</p>
+    </div>
+    
+    <div class="text-block">
+        <p id="mainText">
+    — АЛЛО, МАМ, Я С НЕЙ, НЕ ВОЛНУЙСЯ, ВСЁ НОРМАЛЬНО<br>
+    — Я УТОНУЛ В ЕЁ ГЛАЗАХ, ТАМ МОЙ СВЕТ, МОЯ ВЕСНА<br>
+    — НО ОСКОЛКИ В МОЁМ СЕРДЦЕ, СТАНЕТ ЛУЧШЕ, ОБЕЩАЙ<br>
+    — ЛЕДЯНОЙ ОСКОЛОК, А С ТОБОЙ В ОБЪЯТЬЯХ — ПРОСТО РАЙ<br>
+    — ДАЙТЕ ЕЩЁ ЭТИХ ЗВЁЗД, ЧТОБ УПАСТЬ И ЗАГАДАТЬ<br>
+    — ЧТОБЫ ТЫ НЕ ПЛАКАЛА, А Я ПЕРЕСТАЛ СТРАДАТЬ<br>
+    — ВМЕСТО СЛЁЗ БУДЕТ СМЕХ И ЖЕЛАНИЕ ОБНИМАТЬСЯ<br>
+    — ДАВАЙ БУДЕМ ПРОСТО РЯДОМ И ДРУГ ДРУГА СОГРЕВАТЬ<br>
+    — ПУСТЬ ЗА НАМИ ВСЕ СЛЕДЯТ, НО НЕ УЧАТ ПРЕДАВАТЬ<br>
+    — С НЕБА ВДРУГ УПАЛА СИНЕ-ЯРКАЯ ЗВЕЗДА
+        </p>
+    </div>
+    
+    <div class="music-player">
+        <div class="music-header">
+            <span class="music-label">музыка</span>
+        </div>
+        <div class="music-track">
+            <span class="track-icon">🎵</span>
+            <span class="track-name">MY LIFE</span>
+        </div>
+        <div class="progress-container">
+            <span class="time-current" id="currentTime">00:00</span>
+            <input type="range" id="progressBar" value="0" step="1" class="progress-bar">
+            <span class="time-duration" id="durationTime">02:28</span>
+        </div>
+        <button id="musicToggleBtn">▶ ВКЛЮЧИТЬ</button>
+    </div>
+    
+    <div class="social-buttons">
+        <a href="https://t.me/SxSlavyan" target="_blank" class="social-btn telegram">TELEGRAM</a>
+        <a href="https://discordapp.com/users/1387410580494749717" target="_blank" class="social-btn discord">DISCORD</a>
+        <a href="https://steamcommunity.com/profiles/76561199810357842/" target="_blank" class="social-btn steam">STEAM</a>
+    </div>
+    
+</div>
+
+<audio id="bgMusic" loop>
+    <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<script src="script.js"></script>
+</body>
+</html>
